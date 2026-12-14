@@ -1,0 +1,29 @@
+:root{
+/* Base — sampled from the bookshelf collage */
+--teal-50:#e3f1ef;--teal-100:#c4e3e1;--teal-300:#5fa9b0;--teal-500:#227984;--teal-700:#17565e;--teal-900:#0e363b;
+--wood-300:#e0a86a;--wood-500:#be7c43;--wood-700:#885125;--wood-900:#4f2e15;
+--sunflower-200:#ffe08a;--sunflower-500:#ffb600;--sunflower-700:#c98a00;
+--violet-200:#d9c4ff;--violet-500:#8c52ff;--violet-700:#5c2ed1;
+--bubblegum-200:#ffdcf6;--bubblegum-400:#ffb7ee;--raspberry-500:#c42e6b;--raspberry-700:#8f1f4d;
+--butter-100:#fff3cb;--butter-300:#ffebb9;
+--sky-200:#cfe3ea;--sky-400:#8fb9c9;
+--coral-400:#ff8a7c;--coral-500:#fc6253;--coral-700:#c63a2d;
+--apricot-300:#fed374;--apricot-500:#fca368;
+--salmon-400:#f3a18d;
+--lagoon-500:#24a4c3;
+--ink-navy-500:#455580;
+--paper-50:#fffbf2;--paper-100:#fdf6e7;--paper-200:#f5e9d0;--paper-300:#e8d6b3;
+--ink-900:#2a1d17;--ink-700:#4d3a30;--ink-500:#7a6558;--ink-300:#b3a194;
+--white:#ffffff;
+/* Semantic */
+--surface-page:var(--teal-500);--surface-page-deep:var(--teal-700);
+--surface-paper:var(--paper-100);--surface-card:var(--paper-50);--surface-wood:var(--wood-700);
+--text-on-teal:var(--white);--text-on-teal-muted:var(--teal-100);
+--text-body:var(--ink-900);--text-muted:var(--ink-500);--text-heading:var(--ink-900);
+--text-link:var(--raspberry-500);--text-link-hover:var(--raspberry-700);
+--accent-primary:var(--sunflower-500);--accent-secondary:var(--bubblegum-400);--accent-tertiary:var(--violet-500);
+--accent-hot:var(--coral-500);
+--border-ink:var(--ink-900);--border-soft:var(--paper-300);
+--focus-ring:var(--violet-500);
+--success:#3f9b5a;--danger:var(--coral-700);
+}
