@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T00:00:00Z",
+ "updatedAt": "2026-12-14T15:15:09.263Z",
  "sections": [
   {
    "id": "favourites",
@@ -150,14 +150,14 @@
    "author": "Frank Herbert",
    "image": "assets/spine-dune.png",
    "height": 380,
-   "width": 66,
+   "width": 53,
    "post": "dune"
   },
   {
    "title": "The Perks of Being a Wallflower",
    "author": "Stephen Chbosky",
    "image": "assets/spine-perks.png",
-   "height": 400,
+   "height": 360,
    "width": 26,
    "post": ""
   },
@@ -165,8 +165,8 @@
    "title": "Girl, Woman, Other",
    "author": "Bernardine Evaristo",
    "image": "assets/spine-girl-woman-other.png",
-   "height": 330,
-   "width": 43,
+   "height": 410,
+   "width": 34,
    "post": ""
   },
   {
@@ -174,32 +174,35 @@
    "author": "Jane Austen",
    "image": "assets/spine-pride-prejudice.png",
    "height": 350,
-   "width": 66,
+   "width": 46,
    "post": ""
   },
   {
    "title": "Purple Hibiscus",
    "author": "C. N. Adichie",
    "color": "violet",
-   "height": 320,
-   "width": 58,
-   "post": ""
+   "height": 365,
+   "width": 37,
+   "post": "",
+   "image": "assets/shelf/purple-hibiscus-spine-mxnelz85.webp"
   },
   {
    "title": "Intermezzo",
    "author": "Sally Rooney",
    "color": "sunflower",
-   "height": 290,
+   "height": 430,
    "width": 64,
-   "post": ""
+   "post": "",
+   "image": "assets/shelf/intermezzo-spine-mxnen3h6.webp"
   },
   {
    "title": "Prophet Song",
    "author": "Paul Lynch",
    "color": "apricot",
-   "height": 300,
-   "width": 56,
-   "post": ""
+   "height": 430,
+   "width": 49,
+   "post": "",
+   "image": "assets/shelf/prophet-song-spine-mxnextld.webp"
   },
   {
    "title": "Happy Place",
@@ -213,17 +216,19 @@
    "title": "How to Be a Revolutionary",
    "author": "C. A. Davids",
    "color": "lagoon",
-   "height": 380,
-   "width": 58,
-   "post": ""
+   "height": 430,
+   "width": 28,
+   "post": "",
+   "image": "assets/shelf/how-to-be-a-revolutionary-spine-mxnepu27.webp"
   },
   {
    "title": "The Island of Missing Trees",
    "author": "Elif Shafak",
    "color": "apricot",
-   "height": 410,
-   "width": 64,
-   "post": ""
+   "height": 430,
+   "width": 61,
+   "post": "",
+   "image": "assets/shelf/the-island-of-missing-trees-spine-mxnetqqt.webp"
   },
   {
    "title": "Better Than the Movies",
